@@ -9,8 +9,8 @@ export default defineConfig({
     crx({ 
       manifest, 
       contentScripts: {
-        
-      }
+        standaloneFiles: ["src/content/index.ts"],
+      },
     }),
   ],
 });

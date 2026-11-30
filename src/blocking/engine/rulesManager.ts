@@ -10,5 +10,11 @@ export async function updateBlockingRules(
         const shouldEnabled = BLOCKING_RULESETS
         .filter((ruleset) => state[ruleset.category])
         .map((ruleset) => ruleset.id);
+
+        const shouldDisable = BLOCKING_RULESETS
+        .filter((ruleset) => !state[ruleset.category])
+        .map((ruleset) => ruleset.id);
+
+        
     }
 }

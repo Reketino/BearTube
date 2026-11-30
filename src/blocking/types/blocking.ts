@@ -6,3 +6,9 @@ export interface BlockingRuleset {
     description: string;
     enabledByDefault: boolean;
 }
+
+export interface BlockingState {
+    ads: boolean;
+    trackers: boolean;
+    youtube: boolean;
+}

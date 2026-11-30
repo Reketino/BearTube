@@ -29,6 +29,10 @@ export async function updateBlockingRules(
         ) {
             return;
         }
-        
-    }
+
+        await chrome.declarativeNetRequest.updateEnabledRulesets({
+            enableRulesetIds,
+            disableRulesetIds,
+        });
+    } 
 }

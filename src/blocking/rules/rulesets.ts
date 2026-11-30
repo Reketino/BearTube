@@ -1,6 +1,6 @@
 import type { BlockingRuleset } from "../types/blocking";
 
-export const Blocking_Ruleset: BlockingRuleset[] = [
+export const BLOCKING_RULESETS: BlockingRuleset[] = [
   {
     id: "ads",
     category: "ads",
@@ -21,6 +21,6 @@ export const Blocking_Ruleset: BlockingRuleset[] = [
   },
 ];
 
-export const RULESET_IDS = Blocking_Ruleset.map(
+export const RULESET_IDS = BLOCKING_RULESETS.map(
     (ruleset) => ruleset.id,
 );

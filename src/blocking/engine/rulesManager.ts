@@ -7,13 +7,17 @@ export async function updateBlockingRules(
         const currentlyEnabled =
         await chrome.declarativeNetRequest.getEnabledRulesets();
 
-        const shouldEnabled = BLOCKING_RULESETS
+        const shouldEnable = BLOCKING_RULESETS
         .filter((ruleset) => state[ruleset.category])
         .map((ruleset) => ruleset.id);
 
         const shouldDisable = BLOCKING_RULESETS
         .filter((ruleset) => !state[ruleset.category])
         .map((ruleset) => ruleset.id);
+
+        const enableRulesetIds = shouldEnable.filter(
+            (id) => !currentlyEnabled.includes(id),
+        );
 
         
     }

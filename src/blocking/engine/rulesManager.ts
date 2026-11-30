@@ -23,6 +23,12 @@ export async function updateBlockingRules(
             (id) => currentlyEnabled.includes(id),
         );
 
+        if (
+            enableRulesetIds.length === 0 &&
+            disableRulesetIds.length === 0
+        ) {
+            return;
+        }
         
     }
 }

@@ -1,4 +1,4 @@
-import type { BlockingRuleset  } from "../types/blocking";
+import type { BlockingRuleset } from "../types/blocking";
 
 export const Blocking_Ruleset: BlockingRuleset[] = [
   {

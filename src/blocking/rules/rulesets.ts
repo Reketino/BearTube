@@ -13,4 +13,10 @@ export const BlockingRuleset: BlockingRulesetType[] = [
         description: "Blocks tracking and analytics requests",
         enabledByDefault: false,
     },
-]
+    {
+        id: "youtube",
+        category: "youtube",
+        description: "YouTube-specific network filtering",
+        enabledByDefault: false,
+    },
+];

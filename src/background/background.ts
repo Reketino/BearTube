@@ -1,4 +1,5 @@
 import { getSettings } from "../storage/settings";
+import { updateBlockingRules } from "../blocking/engine/rulesManager";
 import { debug } from "../utils/debug";
 
 const RULESET_ID = "ads";

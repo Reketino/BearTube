@@ -34,5 +34,7 @@ export async function updateBlockingRules(
             enableRulesetIds,
             disableRulesetIds,
         });
-    } 
+    } catch (error) {
+        console.error("[BearTube] Failed to update blocking rules:", error);
+    };
 }

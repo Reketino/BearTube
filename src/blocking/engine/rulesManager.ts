@@ -19,6 +19,10 @@ export async function updateBlockingRules(
             (id) => !currentlyEnabled.includes(id),
         );
 
+        const disableRulesetIds = shouldDisable.filter(
+            (id) => currentlyEnabled.includes(id),
+        );
+
         
     }
 }

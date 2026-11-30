@@ -1,4 +1,4 @@
-export type BlockingCategory = "ads" | "tracker" | "youtube";
+export type BlockingCategory = "ads" | "trackers" | "youtube";
 
 export interface BlockingRuleset {
   id: string;

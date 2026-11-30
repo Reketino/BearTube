@@ -109,7 +109,7 @@ After making changes, rebuild the extension and reload it from the Extensions pa
 - [x] Hide Shorts sidebar navigation
 - [x] Block direct Shorts navigation
 - [x] Improve popup UI
-- [ ] Add BearTube branding and logo
+- [x] Add BearTube branding and logo
 
 ## Status
 

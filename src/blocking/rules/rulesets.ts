@@ -20,3 +20,7 @@ export const Blocking_Ruleset: BlockingRuleset[] = [
     enabledByDefault: false,
   },
 ];
+
+export const RULESET_IDS = Blocking_Ruleset.map(
+    (ruleset) => ruleset.id,
+);

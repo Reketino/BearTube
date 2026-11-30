@@ -106,7 +106,7 @@ After making changes, rebuild the extension and reload it from the Extensions pa
 - [x] Hide Shorts notifications
 - [x] Configurable filters
 - [x] Persistent settings
-- [ ] Hide Shorts sidebar navigation
+- [x] Hide Shorts sidebar navigation
 - [ ] Block direct Shorts navigation
 - [ ] Improve popup UI
 - [ ] Add BearTube branding and logo

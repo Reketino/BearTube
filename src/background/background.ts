@@ -5,8 +5,14 @@ import { debug } from "../utils/debug";
 
 
 async function updateAdBlocking(): Promise<void> {
-  
-}
+  try {
+    const settings = await getSettings();
+
+    
+  } catch (error) {
+
+  }
+} 
 
 function initialize(): void {
   debug("🐻 BearTube background initializing");

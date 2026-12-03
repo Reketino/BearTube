@@ -2,11 +2,15 @@ import { getSettings } from "../storage/settings";
 import { updateBlockingRules } from "../blocking/engine/rulesManager";
 import { debug } from "../utils/debug";
 
-
-
 async function updateAdBlocking(): Promise<void> {
   try {
     const settings = await getSettings();
+
+    const blockingState = {
+      ads: settings.enabled && settings.blockAds,
+      trackers: false,
+      youtube: false,
+    };
 
     
   } catch (error) {

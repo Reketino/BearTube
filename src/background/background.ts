@@ -12,7 +12,8 @@ async function updateAdBlocking(): Promise<void> {
       youtube: false,
     };
 
-    
+    await updateBlockingRules(blockingState);
+
   } catch (error) {
 
   }

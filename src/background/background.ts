@@ -14,6 +14,7 @@ async function updateAdBlocking(): Promise<void> {
 
     await updateBlockingRules(blockingState);
 
+    debug("Blocking state updated:", blockingState);
   } catch (error) {
 
   }

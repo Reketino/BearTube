@@ -16,7 +16,7 @@ async function updateAdBlocking(): Promise<void> {
 
     debug("Blocking state updated:", blockingState);
   } catch (error) {
-
+    console.error("[BearTube] Failed to update blocking state:", error);
   }
 } 
 
@@ -25,9 +25,7 @@ function initialize(): void {
 
   void updateAdBlocking();
 
-  chrome.storage.onChanged.addListener(async (changes, areaName) => {
-    if (areaName !== "sync") return;
-    if (!changes.enabled && !changes.blockAds) return;
+  chrome.storage.onChanged.addListener((changes, areaName) => {
 
     debug("Block Ads setting changed");
     void updateAdBlocking();

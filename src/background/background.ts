@@ -26,7 +26,9 @@ function initialize(): void {
   void updateAdBlocking();
 
   chrome.storage.onChanged.addListener((changes, areaName) => {
-
+    if (areaName !== "sync") {
+      
+    }
     debug("Block Ads setting changed");
     void updateAdBlocking();
   });

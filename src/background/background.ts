@@ -29,6 +29,10 @@ function initialize(): void {
     if (areaName !== "sync") {
       return;
     }
+
+    if (!changes.enabled && !changes.blockAds) {
+      
+    }
     
     debug("Block Ads setting changed");
     void updateAdBlocking();

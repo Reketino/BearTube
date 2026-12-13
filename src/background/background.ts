@@ -31,7 +31,7 @@ function initialize(): void {
     }
 
     if (!changes.enabled && !changes.blockAds) {
-      
+      return;
     }
     
     debug("Block Ads setting changed");

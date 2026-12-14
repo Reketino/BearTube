@@ -18,7 +18,7 @@ async function updateAdBlocking(): Promise<void> {
   } catch (error) {
     console.error("[BearTube] Failed to update blocking state:", error);
   }
-} 
+}
 
 function initialize(): void {
   debug("🐻 BearTube background initializing");
@@ -33,8 +33,9 @@ function initialize(): void {
     if (!changes.enabled && !changes.blockAds) {
       return;
     }
-    
+
     debug("Block Ads setting changed");
+
     void updateAdBlocking();
   });
 }

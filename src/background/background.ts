@@ -2,7 +2,7 @@ import { getSettings } from "../storage/settings";
 import { updateBlockingRules } from "../blocking/engine/rulesManager";
 import { debug } from "../utils/debug";
 
-async function updateAdBlocking(): Promise<void> {
+async function updateBlocking(): Promise<void> {
   try {
     const settings = await getSettings();
 
@@ -23,7 +23,7 @@ async function updateAdBlocking(): Promise<void> {
 function initialize(): void {
   debug("🐻 BearTube background initializing");
 
-  void updateAdBlocking();
+  void updateBlocking();
 
   chrome.storage.onChanged.addListener((changes, areaName) => {
     if (areaName !== "sync") {

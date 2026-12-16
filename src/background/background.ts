@@ -36,7 +36,7 @@ function initialize(): void {
 
     debug("Block Ads setting changed");
 
-    void updateAdBlocking();
+    void updateBlocking();
   });
 }
 

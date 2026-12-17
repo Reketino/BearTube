@@ -8,6 +8,8 @@ const AD_SELECTORS = [
   "ytd-promoted-video-renderer",
   "#masthead-ad",
   "#player-ads",
+
+  ".ytp-ad-overlay-container",
 ].join(",\n");
 
 export function filterAds(enabled: boolean): void {

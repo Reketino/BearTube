@@ -11,6 +11,7 @@ const AD_SELECTORS = [
 
   ".ytp-ad-overlay-container",
   ".ytp-ad-player-overlay",
+  ".ytp-ad-player-overlay-layout",
 ].join(",\n");
 
 export function filterAds(enabled: boolean): void {

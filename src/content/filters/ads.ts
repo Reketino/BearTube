@@ -36,8 +36,7 @@ export function filterAds(enabled: boolean): void {
   style.textContent = `
     ${AD_SELECTORS} {
       display: none !important;
-    }
-  `;
+    }`;
 
   (document.head ?? document.documentElement).appendChild(style);
 }

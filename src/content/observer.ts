@@ -3,7 +3,7 @@ import { runFilters } from "./filters";
 import { debug } from "../utils/debug";
 
 let observer: MutationObserver | null = null;
-let scheduled = false; // Prevent multiple filter runs during the same animation frame 🏃🏻‍➡️
+let scheduled = false; 
 
 async function runCurrentFilters() {
   const settings = await getSettings();

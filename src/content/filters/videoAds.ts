@@ -1,0 +1,1 @@
+const STYLE_ID = "beartube-video-ad-filter";

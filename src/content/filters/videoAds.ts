@@ -1,5 +1,6 @@
 const STYLE_ID = "beartube-video-ad-filter";
 
 const AD_SELECTORS = [
-    "ytd-ad-slot-renderer",
+    ".html5-video-player.ad-showing .ytp-ad-overlay-container",
+    ".html5-video-player.ad-showing .ytp-ad-player-overlay",
 ]
